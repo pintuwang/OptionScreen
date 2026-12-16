@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-15 10:28 UTC",
+  "fetched_at": "2026-12-16 06:15 UTC",
   "ticker": "MSTR",
   "option_type": "put",
   "strike": 130.0,
   "range": 5.0,
-  "current_price": 59.05,
+  "current_price": 56.76,
   "hv_context": {
     "currentHV": 0.958747,
     "hvPct": 81,

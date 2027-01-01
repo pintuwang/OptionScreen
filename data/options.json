@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2027-01-01 01:29 UTC",
+  "fetched_at": "2027-01-01 20:38 UTC",
   "ticker": "MSTR",
   "option_type": "put",
   "strike": 130.0,
   "range": 5.0,
   "current_price": 64.1,
   "hv_context": {
-    "currentHV": 0.999932,
+    "currentHV": 0.996496,
     "hvPct": 85,
     "hvMin": 0.533823,
     "hvMax": 1.172094
@@ -26,7 +26,7 @@
       "open_interest": 0,
       "volume": 1,
       "implied_volatility": 2.089849,
-      "iv_vs_hv": 2.09,
+      "iv_vs_hv": 2.0972,
       "in_the_money": true
     },
     {
@@ -42,7 +42,7 @@
       "open_interest": 0,
       "volume": 2,
       "implied_volatility": 2.132817,
-      "iv_vs_hv": 2.133,
+      "iv_vs_hv": 2.1403,
       "in_the_money": true
     },
     {
@@ -58,7 +58,7 @@
       "open_interest": 0,
       "volume": 1,
       "implied_volatility": 2.281254,
-      "iv_vs_hv": 2.2814,
+      "iv_vs_hv": 2.2893,
       "in_the_money": true
     },
     {
@@ -74,7 +74,7 @@
       "open_interest": 62,
       "volume": 93,
       "implied_volatility": 1.527346,
-      "iv_vs_hv": 1.5274,
+      "iv_vs_hv": 1.5327,
       "in_the_money": true
     },
     {
@@ -90,7 +90,7 @@
       "open_interest": 217,
       "volume": 526,
       "implied_volatility": 1.558596,
-      "iv_vs_hv": 1.5587,
+      "iv_vs_hv": 1.5641,
       "in_the_money": true
     },
     {
@@ -106,7 +106,7 @@
       "open_interest": 14,
       "volume": 1483,
       "implied_volatility": 1.626955,
-      "iv_vs_hv": 1.6271,
+      "iv_vs_hv": 1.6327,
       "in_the_money": true
     },
     {
@@ -122,7 +122,7 @@
       "open_interest": 0,
       "volume": 9,
       "implied_volatility": 1.228519,
-      "iv_vs_hv": 1.2286,
+      "iv_vs_hv": 1.2328,
       "in_the_money": true
     },
     {
@@ -138,7 +138,7 @@
       "open_interest": 0,
       "volume": 1,
       "implied_volatility": 1.207035,
-      "iv_vs_hv": 1.2071,
+      "iv_vs_hv": 1.2113,
       "in_the_money": true
     },
     {
@@ -154,7 +154,7 @@
       "open_interest": 0,
       "volume": 1,
       "implied_volatility": 1.097661,
-      "iv_vs_hv": 1.0977,
+      "iv_vs_hv": 1.1015,
       "in_the_money": true
     },
     {
@@ -170,7 +170,7 @@
       "open_interest": 0,
       "volume": 6,
       "implied_volatility": 1.121098,
-      "iv_vs_hv": 1.1212,
+      "iv_vs_hv": 1.125,
       "in_the_money": true
     },
     {
@@ -186,7 +186,7 @@
       "open_interest": 0,
       "volume": 6,
       "implied_volatility": 1.448245,
-      "iv_vs_hv": 1.4483,
+      "iv_vs_hv": 1.4533,
       "in_the_money": true
     },
     {
@@ -202,7 +202,7 @@
       "open_interest": 1532,
       "volume": 2,
       "implied_volatility": 0.848146,
-      "iv_vs_hv": 0.8482,
+      "iv_vs_hv": 0.8511,
       "in_the_money": true
     },
     {
@@ -218,7 +218,7 @@
       "open_interest": 5163,
       "volume": 2,
       "implied_volatility": 0.84131,
-      "iv_vs_hv": 0.8414,
+      "iv_vs_hv": 0.8443,
       "in_the_money": true
     },
     {
@@ -234,7 +234,7 @@
       "open_interest": 1670,
       "volume": 2,
       "implied_volatility": 0.840822,
-      "iv_vs_hv": 0.8409,
+      "iv_vs_hv": 0.8438,
       "in_the_money": true
     },
     {
@@ -250,7 +250,7 @@
       "open_interest": 1001,
       "volume": 12,
       "implied_volatility": 0.80176,
-      "iv_vs_hv": 0.8018,
+      "iv_vs_hv": 0.8046,
       "in_the_money": true
     },
     {
@@ -266,7 +266,7 @@
       "open_interest": 1028,
       "volume": 25,
       "implied_volatility": 0.797365,
-      "iv_vs_hv": 0.7974,
+      "iv_vs_hv": 0.8002,
       "in_the_money": true
     },
     {
@@ -282,7 +282,7 @@
       "open_interest": 1478,
       "volume": 10,
       "implied_volatility": 0.777346,
-      "iv_vs_hv": 0.7774,
+      "iv_vs_hv": 0.7801,
       "in_the_money": true
     },
     {
@@ -298,7 +298,7 @@
       "open_interest": 1804,
       "volume": 8,
       "implied_volatility": 0.782229,
-      "iv_vs_hv": 0.7823,
+      "iv_vs_hv": 0.785,
       "in_the_money": true
     },
     {
@@ -314,7 +314,7 @@
       "open_interest": 1430,
       "volume": 1,
       "implied_volatility": 0.776858,
-      "iv_vs_hv": 0.7769,
+      "iv_vs_hv": 0.7796,
       "in_the_money": true
     },
     {
@@ -330,7 +330,7 @@
       "open_interest": 1805,
       "volume": 2,
       "implied_volatility": 0.760012,
-      "iv_vs_hv": 0.7601,
+      "iv_vs_hv": 0.7627,
       "in_the_money": true
     },
     {
@@ -346,7 +346,7 @@
       "open_interest": 15,
       "volume": 1,
       "implied_volatility": 0.758303,
-      "iv_vs_hv": 0.7584,
+      "iv_vs_hv": 0.761,
       "in_the_money": true
     },
     {
@@ -362,7 +362,7 @@
       "open_interest": 100,
       "volume": 1,
       "implied_volatility": 0.753909,
-      "iv_vs_hv": 0.754,
+      "iv_vs_hv": 0.7566,
       "in_the_money": true
     },
     {
@@ -378,7 +378,7 @@
       "open_interest": 170,
       "volume": 8,
       "implied_volatility": 0.803591,
-      "iv_vs_hv": 0.8036,
+      "iv_vs_hv": 0.8064,
       "in_the_money": true
     },
     {
@@ -394,7 +394,7 @@
       "open_interest": 1281,
       "volume": 1,
       "implied_volatility": 0.74219,
-      "iv_vs_hv": 0.7422,
+      "iv_vs_hv": 0.7448,
       "in_the_money": true
     },
     {
@@ -410,7 +410,7 @@
       "open_interest": 1434,
       "volume": 2,
       "implied_volatility": 0.728885,
-      "iv_vs_hv": 0.7289,
+      "iv_vs_hv": 0.7314,
       "in_the_money": true
     },
     {
@@ -426,7 +426,7 @@
       "open_interest": 2385,
       "volume": 2,
       "implied_volatility": 0.728396,
-      "iv_vs_hv": 0.7284,
+      "iv_vs_hv": 0.731,
       "in_the_money": true
     },
     {
@@ -442,7 +442,7 @@
       "open_interest": 972,
       "volume": 281,
       "implied_volatility": 0.718875,
-      "iv_vs_hv": 0.7189,
+      "iv_vs_hv": 0.7214,
       "in_the_money": true
     },
     {
@@ -458,7 +458,7 @@
       "open_interest": 2377,
       "volume": 1,
       "implied_volatility": 0.710818,
-      "iv_vs_hv": 0.7109,
+      "iv_vs_hv": 0.7133,
       "in_the_money": true
     },
     {
@@ -474,7 +474,7 @@
       "open_interest": 1163,
       "volume": 10,
       "implied_volatility": 0.704959,
-      "iv_vs_hv": 0.705,
+      "iv_vs_hv": 0.7074,
       "in_the_money": true
     },
     {
@@ -490,7 +490,7 @@
       "open_interest": 571,
       "volume": 1,
       "implied_volatility": 0.706912,
-      "iv_vs_hv": 0.707,
+      "iv_vs_hv": 0.7094,
       "in_the_money": true
     },
     {
@@ -506,7 +506,7 @@
       "open_interest": 857,
       "volume": 3,
       "implied_volatility": 0.701175,
-      "iv_vs_hv": 0.7012,
+      "iv_vs_hv": 0.7036,
       "in_the_money": true
     },
     {
@@ -522,7 +522,7 @@
       "open_interest": 803,
       "volume": 52,
       "implied_volatility": 0.694217,
-      "iv_vs_hv": 0.6943,
+      "iv_vs_hv": 0.6967,
       "in_the_money": true
     },
     {
@@ -538,7 +538,7 @@
       "open_interest": 2290,
       "volume": 40,
       "implied_volatility": 0.677982,
-      "iv_vs_hv": 0.678,
+      "iv_vs_hv": 0.6804,
       "in_the_money": true
     },
     {
@@ -554,7 +554,7 @@
       "open_interest": 128,
       "volume": 1,
       "implied_volatility": 0.670047,
-      "iv_vs_hv": 0.6701,
+      "iv_vs_hv": 0.6724,
       "in_the_money": true
     },
     {
@@ -570,7 +570,7 @@
       "open_interest": 364,
       "volume": 5,
       "implied_volatility": 0.664798,
-      "iv_vs_hv": 0.6648,
+      "iv_vs_hv": 0.6671,
       "in_the_money": true
     },
     {
@@ -586,7 +586,7 @@
       "open_interest": 173,
       "volume": 1,
       "implied_volatility": 0.6543,
-      "iv_vs_hv": 0.6543,
+      "iv_vs_hv": 0.6566,
       "in_the_money": true
     },
     {
@@ -602,7 +602,7 @@
       "open_interest": 3829,
       "volume": 1,
       "implied_volatility": 0.647464,
-      "iv_vs_hv": 0.6475,
+      "iv_vs_hv": 0.6497,
       "in_the_money": true
     },
     {
@@ -618,7 +618,7 @@
       "open_interest": 3604,
       "volume": 2,
       "implied_volatility": 0.643741,
-      "iv_vs_hv": 0.6438,
+      "iv_vs_hv": 0.646,
       "in_the_money": true
     },
     {
@@ -634,7 +634,7 @@
       "open_interest": 45,
       "volume": 1,
       "implied_volatility": 0.651584,
-      "iv_vs_hv": 0.6516,
+      "iv_vs_hv": 0.6539,
       "in_the_money": true
     },
     {
@@ -650,7 +650,7 @@
       "open_interest": 96,
       "volume": 1,
       "implied_volatility": 0.644413,
-      "iv_vs_hv": 0.6445,
+      "iv_vs_hv": 0.6467,
       "in_the_money": true
     },
     {
@@ -666,7 +666,7 @@
       "open_interest": 129,
       "volume": 2,
       "implied_volatility": 0.638798,
-      "iv_vs_hv": 0.6388,
+      "iv_vs_hv": 0.641,
       "in_the_money": true
     }
   ]
